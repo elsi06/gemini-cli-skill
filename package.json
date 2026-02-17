@@ -1,0 +1,13 @@
+{
+  "name": "gemini-cli-skill",
+  "version": "1.0.0",
+  "description": "A skill to execute the gemini-cli command.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "execa": "^5.1.1"
+  }
+}
